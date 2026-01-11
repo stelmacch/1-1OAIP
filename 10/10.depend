@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1730708030 source:d:\лабыЅелодед\лабы\10\main.cpp
+	<iostream>
+	<ctime>
+	<stdlib.h>
+

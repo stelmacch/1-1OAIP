@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1726748956 source:d:\лабыЅелодед\лабы\4lab\main.cpp
+	<iostream>
+	<cmath>
+	<cstdio>
+	<windows.h>
+
